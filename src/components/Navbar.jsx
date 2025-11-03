@@ -110,10 +110,10 @@ const Navbar = () => {
             <div className="px-6 py-6 flex flex-col space-y-5 relative">
                 <div className="flex justify-between items-center">
                     <Image
-                        src="/svgs/sme-logo.svg"
+                        src="/svgs/nama-logo.svg"
                         width={105}
                         height={19}
-                        alt="SME logo"
+                        alt="Nama logo"
                     />
 
                     <button className="cursor-pointer group" type="button" onClick={() => setIsOpen(false)}> 
