@@ -72,7 +72,7 @@ const Credit = () => {
                     </div>
 
                     <div
-                     className="flex items-center flex-col md:flex-row gap-3 bg-green-300 mt-5 rounded-3xl py-2.5 px-4">
+                     className="flex items-center flex-col md:flex-row gap-3 bg-gray-4 mt-5 rounded-3xl py-2.5 px-4">
                         <p className="text-sm text-secondary font-normal font-sora leading-[114%]">Join 50+ Institutions</p>
 
                          <div className="flex items-center -space-x-2">
